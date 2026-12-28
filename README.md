@@ -1,47 +1,36 @@
-# Personal Portfolio
+# Holden Turman — Portfolio
 
-Welcome to my personal portfolio! This project showcases my work, skills, and experience as a software developer. It serves as a central place where potential employers, collaborators, and peers can explore my projects and learn more about me.
+Personal portfolio website for introducing Holden, highlighting selected software projects and skills, and sharing contact and resume information.
 
----
+**Live site:** [holdenturman.github.io/PortfolioWebsite](https://holdenturman.github.io/PortfolioWebsite/)
 
-## Live Demo  
-**Portfolio Website:** https://holdenturman.github.io/PortfolioWebsite/
+## Overview
 
----
+The site is a responsive, single-page portfolio with sections for About, Projects, Skills, and Contact. Project cards include short summaries, technology tags, screenshots, and links to source code or live demos. Visitors can also open the resume from the navigation.
 
-## About the Project  
-This portfolio was built to highlight the projects I've created throughout my software development journey. It includes sections for:
+## Built with
 
-- **About Me**
-- **Skills**
-- **Projects**
-- **Resume Download**
-- **Contact Information**
+- **HTML5** for page structure and content
+- **CSS3** for layout, responsive styling, and visual design
+- **Vanilla JavaScript** for interactive behavior, including the navigation menu
 
-The design focuses on clarity, responsiveness, and a clean user experience.
+The site does not use a JavaScript or CSS framework. It loads Google Fonts, Font Awesome icons, and Devicon icons from their respective CDNs.
 
----
+## Run locally
 
-## Tech Stack  
-This portfolio uses:
+No build step or package installation is required. Clone the repository and open `index.html` in a browser, or serve the folder with any static file server.
 
-- **HTML5**
-- **CSS3**
-- **JavaScript**
-- (Optional) Frameworks/libraries  
-  - React  
-  - TailwindCSS  
-  - Bootstrap  
-  - etc.
+## Project structure
 
----
+```text
+.
+├── index.html       # Portfolio content and page structure
+├── style.css        # Layout, styles, and responsive behavior
+├── script.js        # Interactive behavior
+├── images/          # Project screenshots, profile image, and resume
+└── README.md
+```
 
-## Features  
-✔️ Fully responsive layout  
-✔️ Smooth scrolling & animations  
-✔️ Project cards with images + details  
-✔️ Downloadable resume button  
-✔️ Contact section  
-✔️ Clean, organized structure for easy updates  
+## Deployment
 
---- 
+The live portfolio is hosted with GitHub Pages from this repository.
